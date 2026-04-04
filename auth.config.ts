@@ -7,6 +7,7 @@ export const authConfig = {
   pages: {
     signIn: "/login",
   },
+  trustHost:true,
   callbacks: {
     async signIn({ user }) {
       const existingUser = await fetchUserByEmail(user.email ?? "");
